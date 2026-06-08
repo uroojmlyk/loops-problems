@@ -1,0 +1,55 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+// Q1:
+const numbers = [2, 4, 6, 8, 10];
+let newArr = [];
+for(let i = 0; i < numbers.length; i++) {
+    newArr.push(numbers[i] * 3);
+}
+console.log(newArr); // [6, 12, 18, 24, 30]
+
+// Q2:
+const word = "javascript";
+for(let i = 0; i < word.length; i++) {
+    console.log(word[i]);
+}
+
+// Q3:
+const arr1 = [1, 2, 3];
+const arr2 = [4, 5, 6];
+let merged = [];
+for(let i = 0; i < arr1.length; i++) {
+    merged.push(arr1[i]);
+}
+for(let i = 0; i < arr2.length; i++) {
+    merged.push(arr2[i]);
+}
+console.log(merged);
+
+// Q4:
+const mixed = [10, -5, 20, -8, 30];
+let positives = [];
+for(let i = 0; i < mixed.length; i++) {
+    if(mixed[i] > 0) {
+        positives.push(mixed[i]);
+    }
+}
+console.log(positives);
+
+// Q5:
+const nums = [1, 2, 3, 4, 5];
+let squared = [];
+for(let i = 0; i < nums.length; i++) {
+    squared.push(i * i);
+}
+console.log(squared); // [0, 1, 4, 9, 16]
+    
+  </script>
+</body>
+</html>
