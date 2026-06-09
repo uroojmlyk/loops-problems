@@ -1,62 +1,57 @@
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
 </head>
 <body>
-  <script>
-// Ek function likho jo ek number lega (n) aur 1 se n tak ke saare numbers ka sum return karega
-// Example: sumUpTo(5) => 15 (1+2+3+4+5)
-function sumUpTo(n) {
-    let sum = 0;
-    for(let i = 1; i <= n; i++) {
-        sum = sum + i;
-    }
-    return sum;
-}
-
-console.log(sumUpTo(5));  // 15
-// Ek array hai: ["apple", "banana", "apple", "orange", "banana", "apple"]
-// For loop use karke ek object banao jo bataye har fruit kitni baar aaya hai
-// Expected output: { apple: 3, banana: 2, orange: 1 }
-const fruits = ["apple", "banana", "apple", "orange", "banana", "apple"];
-let count = {};
-
-for(let i = 0; i < fruits.length; i++) {
-    let fruit = fruits[i];
-    
-    if(count[fruit] === undefined) {
-        count[fruit] = 1;
-    } else {
-        count[fruit] = count[fruit] + 1;
+    <script>
+// ============================================
+// PROBLEM 21: Multiples of 5 (1 to 50)
+// ============================================
+console.log("Problem 21: Multiples of 5");
+for(let i = 1; i <= 50; i++) {
+    if(i % 5 === 0) {
+        console.log(i);
     }
 }
+console.log("-------------------");
 
-console.log(count); // { apple: 3, banana: 2, orange: 1 }
-// Do arrays diye gaye hain. Ek third array banao jisme sirf woh elements hain jo dono arrays mein common hain
-// Expected output: [3, 4]
+// ============================================
+// PROBLEM 22: Count Vowels in String
+// ============================================
+console.log("Problem 22: Count Vowels");
+const sentence = "javascript is fun";
+let vowelCount = 0;
+const vowels = "aeiouAEIOU";
 
-let arrA = [1, 2, 3, 4, 5];
-let  arrB = [3, 4, 6, 7, 8];
-let arrA = [1, 2, 3, 4, 5];
-let arrB = [3, 4, 6, 7, 8];
-let common = [];
-
-for(let i = 0; i < arrA.length; i++) {
-    for(let j = 0; j < arrB.length; j++) {
-        if(arrA[i] === arrB[j]) {
-            common.push(arrA[i]);
-        }
+for(let i = 0; i < sentence.length; i++) {
+    if(vowels.includes(sentence[i])) {
+        vowelCount++;
     }
 }
+console.log("Vowels count:", vowelCount);
+console.log("-------------------");
 
-console.log(common); // [3, 4]
+// ============================================
+// PROBLEM 23: Sum and Average of Array
+// ============================================
+console.log("Problem 23: Sum and Average");
+const marks = [80, 90, 75, 85, 95];
+let sum = 0;
 
-// Ek array hai jisme numbers hain. For loop use karke sabse chhota (minimum) number find karo
-// Expected output: 3
+for(let i = 0; i < marks.length; i++) {
+    sum = sum + marks[i];
+}
+const average = sum / marks.length;
+console.log("Sum:", sum);
+console.log("Average:", average);
+console.log("-------------------");
 
-const values = [45, 23, 67, 12, 89, 34, 3, 56];
+// ============================================
+// PROBLEM 24: Find Minimum Number
+// ============================================
+console.log("Problem 24: Find Minimum");
 const values = [45, 23, 67, 12, 89, 34, 3, 56];
 let minimum = values[0];
 
@@ -65,15 +60,114 @@ for(let i = 1; i < values.length; i++) {
         minimum = values[i];
     }
 }
+console.log("Minimum:", minimum);
+console.log("-------------------");
 
-console.log(minimum); // 3
-// Ek function likho jo ek string lega aur check karega ke woh palindrome hai ya nahi
-// Palindrome: word same reads backward and forward (e.g., "madam", "racecar")
-// Return true ya false
+// ============================================
+// PROBLEM 25: Reverse a Number
+// ============================================
+console.log("Problem 25: Reverse Number");
+let num = 12345;
+let reversedNum = 0;
+let temp = num;
 
-// Example: isPalindrome("madam") => true
-// Example: isPalindrome("hello") => false
+while(temp > 0) {
+    let lastDigit = temp % 10;
+    reversedNum = (reversedNum * 10) + lastDigit;
+    temp = Math.floor(temp / 10);
+}
+console.log("Original:", num);
+console.log("Reversed:", reversedNum);
+console.log("-------------------");
 
-  </script>
+// ============================================
+// PROBLEM 26: Double Each Number
+// ============================================
+console.log("Problem 26: Double Array");
+const numbers = [1, 2, 3, 4, 5];
+let doubled = [];
+
+for(let i = 0; i < numbers.length; i++) {
+    doubled.push(numbers[i] * 2);
+}
+console.log("Original:", numbers);
+console.log("Doubled:", doubled);
+console.log("-------------------");
+
+// ============================================
+// PROBLEM 27: Count Words in String
+// ============================================
+console.log("Problem 27: Count Words");
+const text = "hello world from javascript";
+let wordCount = 1;
+
+for(let i = 0; i < text.length; i++) {
+    if(text[i] === " ") {
+        wordCount++;
+    }
+}
+console.log("Text:", text);
+console.log("Word count:", wordCount);
+console.log("-------------------");
+
+// ============================================
+// PROBLEM 28: Remove Falsey Values
+// ============================================
+console.log("Problem 28: Remove Falsey Values");
+const mixed = [0, "hello", false, 42, "", "world", null, true];
+let truthy = [];
+
+for(let i = 0; i < mixed.length; i++) {
+    if(mixed[i]) {
+        truthy.push(mixed[i]);
+    }
+}
+console.log("Original:", mixed);
+console.log("After removing falsey:", truthy);
+console.log("-------------------");
+
+// ============================================
+// PROBLEM 29: Number Pattern (1, 22, 333, 4444)
+// ============================================
+console.log("Problem 29: Number Pattern");
+for(let i = 1; i <= 4; i++) {
+    let line = "";
+    for(let j = 1; j <= i; j++) {
+        line = line + i;
+    }
+    console.log(line);
+}
+console.log("-------------------");
+
+// ============================================
+// PROBLEM 30: Compare Two Arrays
+// ============================================
+console.log("Problem 30: Compare Arrays");
+
+function areIdentical(arr1, arr2) {
+    if(arr1.length !== arr2.length) {
+        return false;
+    }
+    
+    for(let i = 0; i < arr1.length; i++) {
+        if(arr1[i] !== arr2[i]) {
+            return false;
+        }
+    }
+    return true;
+}
+
+const arr1 = [1, 2, 3, 4];
+const arr2 = [1, 2, 3, 4];
+const arr3 = [1, 2, 3];
+const arr4 = [1, 2, 4];
+
+console.log("arr1 vs arr2 (identical):", areIdentical(arr1, arr2));
+console.log("arr3 vs arr4 (identical):", areIdentical(arr3, arr4));
+console.log("-------------------");
+
+console.log("✅ All 10 problems completed!");
+
+    </script>
 </body>
 </html>
