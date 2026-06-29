@@ -1,173 +1,419 @@
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
 </head>
+
+<!-- 30 -->
 <body>
-    <script>
-// ============================================
-// PROBLEM 21: Multiples of 5 (1 to 50)
-// ============================================
-console.log("Problem 21: Multiples of 5");
-for(let i = 1; i <= 50; i++) {
-    if(i % 5 === 0) {
-        console.log(i);
-    }
-}
-console.log("-------------------");
+<script>
+// const nums = [1,2,3,4,5];
+// const resut=nums.map((nam)=>{
+//   if(nam%2===0){
+//     return nam*2
+//   }
+//   return nam
+// })
+// console.log(resut);
 
-// ============================================
-// PROBLEM 22: Count Vowels in String
-// ============================================
-console.log("Problem 22: Count Vowels");
-const sentence = "javascript is fun";
-let vowelCount = 0;
-const vowels = "aeiouAEIOU";
+// const users = [
+//  {name:"Ali", active:true},
+//  {name:"Ahmed", active:false},
+//  {name:"Sara", active:true}
+// ];
+// const result=users.filter((nam)=>{
+//   return nam.active===true
+// })
+// console.log(result);
 
-for(let i = 0; i < sentence.length; i++) {
-    if(vowels.includes(sentence[i])) {
-        vowelCount++;
-    }
-}
-console.log("Vowels count:", vowelCount);
-console.log("-------------------");
+// const nums = [5,10,15,20,25];
+// const result=nums.find((nam)=>{
+//   return nam>12
+// })
+// console.log(result);
 
-// ============================================
-// PROBLEM 23: Sum and Average of Array
-// ============================================
-console.log("Problem 23: Sum and Average");
-const marks = [80, 90, 75, 85, 95];
-let sum = 0;
+// const nums = [10,20,30,40,50];
+// const result=nums.findIndex((nam)=>{
+//   return nam>30
+// })
+// console.log(result);
 
-for(let i = 0; i < marks.length; i++) {
-    sum = sum + marks[i];
-}
-const average = sum / marks.length;
-console.log("Sum:", sum);
-console.log("Average:", average);
-console.log("-------------------");
+// const nums = [2,4,6,8,11];
+// let result=nums.some((nam)=>{
+// if(nam%2!==0){
+//   return nam
+// }
+// })
+// console.log(result);
 
-// ============================================
-// PROBLEM 24: Find Minimum Number
-// ============================================
-console.log("Problem 24: Find Minimum");
-const values = [45, 23, 67, 12, 89, 34, 3, 56];
-let minimum = values[0];
+// const users = [
+//  {name:"Ali", age:20},
+//  {name:"Ahmed", age:22},
+//  {name:"Sara", age:18}
+// ];
+// let result=users.every((nam)=>{
+//   return nam.age>=18
+// })
+// console.log(result);
 
-for(let i = 1; i < values.length; i++) {
-    if(values[i] < minimum) {
-        minimum = values[i];
-    }
-}
-console.log("Minimum:", minimum);
-console.log("-------------------");
+// const nums = [10,20,30,40];
+// let result=nums.reduce((acc,curr)=>{
+//   return acc+curr
+// },0)
+// console.log("Sum",result);
+// let average=result/nums.length
+// console.log("Average",average);
 
-// ============================================
-// PROBLEM 25: Reverse a Number
-// ============================================
-console.log("Problem 25: Reverse Number");
-let num = 12345;
-let reversedNum = 0;
-let temp = num;
+// const fruits = ["apple","banana","mango"];
+// console.log(fruits.includes("grapes"));
 
-while(temp > 0) {
-    let lastDigit = temp % 10;
-    reversedNum = (reversedNum * 10) + lastDigit;
-    temp = Math.floor(temp / 10);
-}
-console.log("Original:", num);
-console.log("Reversed:", reversedNum);
-console.log("-------------------");
+// const nums = [100,5,25,40];
+// let result=nums.sort((a,b)=>{
+//   return a-b
+// })
+// console.log(result);
 
-// ============================================
-// PROBLEM 26: Double Each Number
-// ============================================
-console.log("Problem 26: Double Array");
-const numbers = [1, 2, 3, 4, 5];
-let doubled = [];
+// const users = [
+//  {name:"Ali", age:17},
+//  {name:"Ahmed", age:22},
+//  {name:"Sara", age:25}
+// ];
+// let result=users.filter((nam)=>{
+//   return nam.age>=18
+// })
+// console.log(result);
+// let newresult=result.map((nambrr)=>{
+//   return nambrr.name.toUpperCase()
+// })
+// console.log(newresult);
 
-for(let i = 0; i < numbers.length; i++) {
-    doubled.push(numbers[i] * 2);
-}
-console.log("Original:", numbers);
-console.log("Doubled:", doubled);
-console.log("-------------------");
+// const nums = [1,2,3,4,5];
+// let result=nums.reduce((acc,curr)=>{
+//   return acc*curr
+// },1)
+// console.log(result);
 
-// ============================================
-// PROBLEM 27: Count Words in String
-// ============================================
-console.log("Problem 27: Count Words");
-const text = "hello world from javascript";
-let wordCount = 1;
+// const nums = [1,2,3,4,5];
+// let result=nums.reduce((acc,curr)=>{
+//   return acc+curr
+// },0)
+// console.log(result);
 
-for(let i = 0; i < text.length; i++) {
-    if(text[i] === " ") {
-        wordCount++;
-    }
-}
-console.log("Text:", text);
-console.log("Word count:", wordCount);
-console.log("-------------------");
+// const nums = [1,2,3,4,5];
+// let newarr=[]
+// let result=nums.reduce((acc,curr)=>{
+//   return newarr.push(curr*curr)
+// },1)
+// console.log(result);
+// const users = [
+//   {name:"Ali", age:20},
+//   {name:"Ahmed", age:25},
+//   {name:"Sara", age:18}
+// ];
+// let result=users.map((nam)=>{
+//   return nam.name
+// })
 
-// ============================================
-// PROBLEM 28: Remove Falsey Values
-// ============================================
-console.log("Problem 28: Remove Falsey Values");
-const mixed = [0, "hello", false, 42, "", "world", null, true];
-let truthy = [];
+// console.log(result);
 
-for(let i = 0; i < mixed.length; i++) {
-    if(mixed[i]) {
-        truthy.push(mixed[i]);
-    }
-}
-console.log("Original:", mixed);
-console.log("After removing falsey:", truthy);
-console.log("-------------------");
+// const nums = [10,20,30,40,50];
+// let result=nums.filter((nam)=>{
+//   return nam>20
+// })
+// console.log(result);
+// let newresult=result.reduce((acc,curr)=>{
+//   return acc+curr
+// },0)
+// console.log("Sum",newresult);
 
-// ============================================
-// PROBLEM 29: Number Pattern (1, 22, 333, 4444)
-// ============================================
-console.log("Problem 29: Number Pattern");
-for(let i = 1; i <= 4; i++) {
-    let line = "";
-    for(let j = 1; j <= i; j++) {
-        line = line + i;
-    }
-    console.log(line);
-}
-console.log("-------------------");
+// const users = [
+//  {name:"Ali", active:true},
+//  {name:"Ahmed", active:false},
+//  {name:"Sara", active:true}
+// ];
+// let result=users.filter((nam)=>{
+//   return nam.active===true
+// })
+// console.log(result);
+// let newResult=result.map((nam)=>{
+//   return nam.name
+// })
+// console.log(newResult);
 
-// ============================================
-// PROBLEM 30: Compare Two Arrays
-// ============================================
-console.log("Problem 30: Compare Arrays");
 
-function areIdentical(arr1, arr2) {
-    if(arr1.length !== arr2.length) {
-        return false;
-    }
+// const nums = [1,2,3,4,5];
+// let newarr=[]
+// let result=nums.reduce((acc,curr)=>{
+//   return newarr.push(curr*2)
+// },1)
+// console.log(newarr);
+
+// const nums = [1,2,3,4];
+// nums.forEach((nam)=>{
+// console.log(nam*nam);
+
+// })
+
+// const nums = [45,12,89,3,67];
+// let result=nums.sort((a,b)=>{
+//   return a-b
+// })
+// console.log(result);
+
+// const nums = [45,12,89,3,67];
+
+// let result=nums.reduce((acc,curr)=>{
+// return curr>acc ? curr : acc
+// })
+// console.log(result);
+
+// const users = [
+//  {active:true},
+//  {active:false},
+//  {active:true},
+//  {active:true}
+// ];
+// let count=0
+// let result=users.reduce((acc,curr)=>{
+//  if(curr.active===true){
+//   count++
+//  }
+// return count
+ 
+// })
+// console.log(result);
+
+// const nums = [10,20,30,40,50];
+// let sum=0
+// for(i=0 ; i<nums.length; i++){
+//   sum=sum+nums[i]
+// }
+// console.log(sum);
+
+// for(i=5; i>=0; i--){
+//   let pattren=""
+//   for(j=0; j<i; j++){
+//     pattren=pattren+"*"
     
-    for(let i = 0; i < arr1.length; i++) {
-        if(arr1[i] !== arr2[i]) {
-            return false;
-        }
-    }
-    return true;
-}
+//   }
+//       console.log(pattren);
 
-const arr1 = [1, 2, 3, 4];
-const arr2 = [1, 2, 3, 4];
-const arr3 = [1, 2, 3];
-const arr4 = [1, 2, 4];
+// }
 
-console.log("arr1 vs arr2 (identical):", areIdentical(arr1, arr2));
-console.log("arr3 vs arr4 (identical):", areIdentical(arr3, arr4));
-console.log("-------------------");
+// const nums = [45,12,89,3,67];
+// let smallest=nums[0]
+// for(i=0; i<nums.length; i++){
+//   if(nums[i]<smallest){
+//     smallest=nums[i]
+//   }
+// }
+// console.log(smallest);
 
-console.log("✅ All 10 problems completed!");
 
-    </script>
+// const nums = [1,2,3,4,5,6,7,8];
+// let even=0
+// let odd=0
+// for(i=0; i<nums.length; i++){
+//   if(nums[i]%2===0){
+//     even++
+//   }
+//   else{
+//     odd++
+//   }
+// }
+// console.log("even:",even, "Odd", odd);
+
+
+// const nums = [10,20,30,40,50];
+// for(i=nums.length-1; i>=0; i--){
+//   console.log(nums[i]);
+  
+// }
+
+// const nums = [1,2,2,3,4,4,4,5];
+// let count=0
+// for(i=0; i<nums.length; i++){
+//   let found=true
+//   for(j=0; j<i; j++){
+//     if(nums[i]===nums[j]){
+
+//       count++
+//     }
+//   }
+// }
+// console.log(count);
+
+// const nums = [10,45,20,89,67];
+// let largest=nums[0]
+// let second=nums[0]
+// for(i=0; i<nums.length; i++){
+//   if(nums[i]>largest){
+//     largest=nums[i]
+//     second=largest
+//   }
+//   else if(nums[i]>second && nums[i]!==largest){
+//     console.log(second);
+    
+//   }
+// }
+
+
+// const arr1 = [1,2,3,4,5];
+// const arr2 = [3,4,5,6,7];
+// const newarr=[]
+// for(i=0; i<arr1.length; i++){
+//   for(j=0; j<arr2.length; j++){
+//     if(arr1[i]===arr2[j]){
+// newarr.push(arr1[i])
+//     }
+//   }
+// }
+// console.log(newarr);
+
+// const nums = [1,2,2,3,4,4,5];
+// let newArr=[]
+// for(i=0; i<nums.length; i++){
+//   let found=true
+//   for(j=0; j<i; j++){
+//     if(nums[i]===nums[j]){
+//       found=false
+//     // newArr.push(nums[i])
+//     }
+//   }if(found){
+// newArr.push(nums[i])
+// }
+// }
+
+// console.log(newArr);
+
+// const str = "Urooj";
+// let reverse=""
+// for(i=str.length-1; i>=0; i--){
+// reverse=reverse+str[i]console.log(reverse);
+
+
+// const nums = [10,45,20,89,67];
+// let largest=nums[0]
+// let second=nums[0]
+// for(i=0; i<nums.length; i++){
+//   if(nums[i]>largest){
+//     second=largest
+//     largest=nums[i]
+//   }
+//   else if(nums[i]>second && nums[i]!==largest){
+//     second=nums[i]
+//   }
+// }
+// console.log(second);
+
+// const nums = [10,20,30,40,50];
+// let sorted=true
+// for(i=0; i<nums.length; i++){
+//   if(nums[i]>nums[i+1]){
+//     sorted=false
+//     break
+//   }
+// }
+// console.log(sorted);
+
+// ab jo negative hain unhy skip kro baki koo newarray mn store krwao 
+
+// let mix=[1,-2,4,5,6,-8]
+// let newarr=[]
+// for(i=0 ; i<mix.length; i++){
+// if(mix[i]>0){
+// newarr.push(mix[i])
+  
+// }
+
+
+// }
+
+// console.log(newarr);
+//  to check if the string is pallindrome oor not
+
+// let str="MadaM"
+// let reverse=""
+// for(i=str.length-1; i>=0; i--){
+// reverse=reverse+str[i]
+// }
+// console.log(str===reverse);
+
+// find the second largest digit in the array
+
+// let mixup=[1,2,3,4,5,6,7]
+// let largest=mixup[0]
+// let second=mixup[0]
+// for(i=0; i<mixup.length; i++){
+//   if(mixup[i]>largest){
+//   second=largest
+//     largest=mixup[i]
+//   }
+//   else if(mixup[i]>second && mixup[i]!==largest){
+//     second=mixup[i]
+//   }
+// }
+// console.log(second);
+
+// negative koo positive bnaa kr sab koo array mn store kro
+
+// let mixupy=[1,2,3,-4,6,-7]
+// let newarr=[]
+// for(i=0; i<mixupy.length; i++){
+//   if(mixupy[i]<0){
+//   newarr.push(mixupy[i]*-1)
+//   }
+//   else if(mixupy[i]>0){
+// newarr.push(mixupy[i])
+//   }
+// }
+// console.log(newarr);
+
+// let str="racer"
+// let reverse=""
+// for(i=str.length-1; i>=0; i--){
+//   reverse=reverse+str[i]
+// }
+// console.log(str===reverse);
+
+// 
+// let arr=[1,2,4,57,8]
+// let sorted=false
+// for(i=0; i<arr.length; i++){
+//   if(arr[i]===arr[i+1]){
+//     sorted=true
+//   }
+// }
+// console.log(sorted);
+
+const user = {
+  name: "Urooj",
+  age: 22,
+  city: "Faisalabad"
+};
+const{name:userName, city:Location}=user
+console.log(userName,Location);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</script>  
 </body>
 </html>
